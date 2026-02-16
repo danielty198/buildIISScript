@@ -1,0 +1,29 @@
+# iisnode Configuration File
+# This file provides additional configuration options for iisnode
+# Place this file in your application's root directory
+
+# Node.js options
+nodeProcessCommandLine: "C:\\Program Files\\nodejs\\node.exe"
+
+# Logging
+loggingEnabled: true
+logDirectory: iisnode
+devErrorsEnabled: false
+
+# Process management  
+nodeProcessCountPerApplication: 0  # 0 = one per CPU core
+maxConcurrentRequestsPerProcess: 1024
+maxNamedPipeConnectionRetry: 100
+namedPipeConnectionRetryDelay: 250
+
+# Timeouts (in milliseconds)
+gracefulShutdownTimeout: 60000
+
+# Debugging (set to true for development only)
+debuggingEnabled: false
+
+# Environment
+node_env: production
+
+# Watching files for changes (comma-separated)
+watchedFiles: "*.js;iisnode.yml"
